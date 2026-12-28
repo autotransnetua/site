@@ -64,6 +64,21 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 						style={{ display: 'none', visibility: 'hidden' }}
 					/>
 				</noscript>
+				<Script id='google-tag-init' strategy='afterInteractive'>
+					{`window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());`}
+				</Script>
+				<Script
+					id='gtm-new'
+					src='https://www.googletagmanager.com/gtm.js?id=GTM-TWWK2F34'
+					strategy='afterInteractive'
+				/>
+				<Script
+					id='gtm-analytics'
+					src='https://www.googletagmanager.com/gtm.js?id=GTM-WF8T2RGN'
+					strategy='afterInteractive'
+				/>
 				<Header />
 				{children}
 				<Footer />
